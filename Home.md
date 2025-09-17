@@ -1,3 +1,5 @@
+
+<img width="551" height="632" alt="o2" src="https://github.com/user-attachments/assets/290b7f89-bc3a-427e-a1ac-16215c859420" />
 Welcome to the stmlab-week4 wiki!
 Dhaka Parking System – Design Document
 
