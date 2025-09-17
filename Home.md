@@ -16,12 +16,29 @@ Style: Map-based UI; green = available, red = occupied. Audio limited to booking
 
 
 3. Project Flow
-Screens: Login → Main Map → Spot Details → Booking → Active Session → Profile
+. Driver Flows
 
+D1: Discover → Book → Pay
+Open App → Map/List → Spot Details → Duration & Price → Pay → QR Confirmed
 
-Core Flow: Login → Map → Select Spot → Pay → Active Session
+D2: Arrive → Check-In → Exit
+Arrive → Scan QR → Session Active → Extend/Exit → Final Charges → Receipt
 
+2. Owner Flows
 
+O1: Create Listing → Publish
+Owner Dashboard → Add Spot → Set Rules/Pricing → Preview → Submit → Approved → Live
+
+O2: Monitor → Adjust → Payout
+Dashboard → View Bookings → Adjust Availability/Pricing → View Earnings → Request Payout
+
+3. Attendant Flows
+
+A1: Check-In (Entry)
+Attendant Dashboard → Scan QR → Validate → Start Session → Gate Open
+
+A2: End Session → Close
+Active Sessions → Select Booking → Notes/Photos → End Session → Finalize Charges → Close/Escalate
 4. User Interface
 Main Map:
 
