@@ -31,7 +31,7 @@ The user journey is designed to be simple and intuitive. The primary flow involv
 **Main User Flow:**
 1.  **Splash Screen:** App logo displayed on launch.
 2.  **Login/Signup Screen:** User enters credentials or creates a new account.
-3.  **Main Map View:** The core screen. Displays a map with color-coded pins for parking locations. Users can see their current location.
+++++++3.  **Main Map View:** The core screen. Displays a map with color-coded pins for parking locations. Users can see their current location.
 4.  **Spot Details Screen:** Tapping a pin on the map opens this screen, showing the spot's address, hourly rate, and photos.
 5.  **Booking Screen:** User selects the duration and confirms the booking.
 6.  **Payment Gateway:** User enters payment information to complete the transaction.
