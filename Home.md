@@ -2,19 +2,21 @@
 
 This document outlines the project flow and design for Dhaka ParkEase, a mobile application to help users find and book parking spots in Dhaka.
 
------
+
 #EditbyFairuzAnikaAuthoi
 
 ## 1. Team and Title Details
 
 *   **Project Title:** Dhaka ParkEase
 *   **Team Members:**
-    *   Anika Rahman
-    *   Fahim Chowdhury
-    *   Sadia Islam
-    *   Rohan Ahmed
+    *   Fairuz Anika Authoi
+    *   Raiyan Alif
+    *   Subhana Shakil
+    *   Taufik Islam
+    *   Murad jahan
+    *   Md Naiem
 
----
+
 
 ## 2. Overview of the project
 
@@ -23,7 +25,7 @@ This document outlines the project flow and design for Dhaka ParkEase, a mobile 
 *   **Visual Style:** A clean, modern, and map-centric user interface. The design will prioritize clarity and ease of use, with a simple color palette: green for available spots, red for occupied, and a calming blue for the main brand color.
 *   **Audio Style:** Minimalist. Sound will only be used for essential notifications, such as a successful booking confirmation or a warning when parking time is about to expire.
 
----
+
 
 ## 3. Project flow screens and flow
 
