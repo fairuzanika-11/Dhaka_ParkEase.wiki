@@ -109,3 +109,71 @@ This is a list of the required visual and audio assets for the project.
     *   `notification_success.mp3`: A short, positive sound for successful bookings.
     *   `notification_warning.mp3`: A gentle alert sound for when parking time is running low.
     *   `notification_error.mp3`: A subtle sound for failed actions (e.g., payment failure).
+# Team Coding Standards and Workflow
+
+Welcome to our team's official guide for writing clean, consistent, and maintainable code. Adhering to these standards is crucial for efficient collaboration and building high-quality software.
+
+This document is divided into three main sections:
+1.  [Universal Principles](#1-universal-principles)
+2.  [Automation: Enforcing the Standards](#2-automation-enforcing-the-standards)
+3.  [Workflow and Collaboration Standards](#3-workflow-and-collaboration-standards)
+
+---
+
+## 1. Universal Principles
+
+These are the core philosophies our team agrees on. They form the foundation of our coding practices.
+
+### Naming Conventions
+
+Clear and consistent naming is critical for readability.
+
+*   **Be Descriptive**: Names should reveal intent.
+    *   **Bad:** `calcTime()`
+    *   **Good:** `calculateParkingDuration()`
+    *   **Bad:** `flag`
+    *   **Good:** `userHasActiveBooking`
+
+*   **Be Consistent**: We adhere to the following casing conventions.
+    *   `PascalCase` for Classes (e.g., `ParkingLot`, `UserVehicle`)
+    *   `camelCase` for variables and functions (e.g., `findAvailableSpot`, `userName`)
+    *   `SCREAMING_SNAKE_CASE` for constants (e.g., `MAX_PARKING_CAPACITY`, `API_KEY`)
+
+*   **Language**: Use **English** for all variable names, function names, and comments. This is the global industry standard.
+
+### Comments and Documentation
+
+*   **Explain "Why," Not "What"**: Good code should be self-documenting. Comments are reserved for explaining *why* a complex or non-obvious decision was made, not to repeat what the code is doing.
+    *   **Bad:**
+        ```javascript
+        // increment count by 1
+        count++;
+        ```
+    *   **Good:**
+        ```javascript
+        // We add a 5-minute buffer to allow users to gracefully exit the garage.
+        exitTime.addMinutes(5);
+        ```
+
+*   **Function/Method Headers**: Every major function or API endpoint should have a comment block explaining its purpose, parameters, and return value.
+    ```javascript
+    /**
+     * Calculates the total parking fee for a given vehicle.
+     * @param {Date} entryTime - The timestamp when the vehicle entered.
+     * @param {Date} exitTime - The timestamp when the vehicle exited.
+     * @returns {number} The total calculated parking fee.
+     */
+    function calculateParkingFee(entryTime, exitTime) {
+      // ... implementation
+    }
+    ```
+
+### Core Philosophies
+
+*   **DRY (Don't Repeat Yourself)**: If you find the same block of code in multiple places, abstract it into a reusable function or shared component. Duplication is a primary source of maintenance nightmares.
+
+*   **KISS (Keep It Simple, Stupid)**: Favor simple, readable code over clever, complex one-liners. Always write code for the next developer who will read it (which might be you in three months).
+
+### File Organization
+
+We group files by **feature** to keep related code together and improve modularity.
