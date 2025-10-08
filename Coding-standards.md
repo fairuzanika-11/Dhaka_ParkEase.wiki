@@ -18,32 +18,35 @@ We will adopt a standard monorepo structure with a `client` and `server` directo
 
 ```bash
 /daka-parkease
-|-- /client           # React Frontend
-|   |-- /public
-|   |-- /src
-|   |   |-- /api          # Centralized Axios calls
-|   |   |-- /assets       # Images, fonts, etc.
-|   |   |-- /components   # Reusable UI components (e.g., Button.jsx)
-|   |   |-- /hooks        # Custom React hooks (e.g., useAuth.js)
-|   |   |-- /pages        # Main page components (e.g., HomePage.jsx)
-|   |   |-- /utils        # Utility functions (e.g., formatters, validators)
-|   |   |-- App.jsx
-|   |   |-- index.js
-|   |-- package.json
-|   |-- tailwind.config.js
-|
-|-- /server           # Node.js/Express Backend
-|   |-- /config         # Database connection, environment variables
-|   |-- /controllers    # Logic for handling requests (e.g., authController.js)
-|   |-- /middleware     # Express middleware (e.g., authMiddleware.js)
-|   |-- /models         # Mongoose database schemas (e.g., User.js)
-|   |-- /routes         # API route definitions (e.g., authRoutes.js)
-|   |-- .env            # Environment variables (NEVER commit this file)
-|   |-- server.js       # Main server entry point
-|   |-- package.json
-|
-|-- .gitignore
-|-- README.md
+│
+├── App.js                # Main app starter
+├── index.js              # Entry point
+├── .env                  # For environment variables
+├── src/
+│   ├── assets/           # Images, fonts, icons
+│   ├── components/       # Reusable UI components (Button, Card, etc.)
+│   ├── screens/          # Major screens (LoginScreen, DashboardScreen, etc.)
+│   ├── navigations/      # React Navigation config
+│   ├── styles/           # Common styles and theming
+│   ├── utils/            # Utility functions, constants
+│   └── api/              # API calls if needed
+│
+└── package.json
+│
+├── App.js                # Main app starter
+├── index.js              # Entry point
+├── .env                  # For environment variables
+├── src/
+│   ├── assets/           # Images, fonts, icons
+│   ├── components/       # Reusable UI components (Button, Card, etc.)
+│   ├── screens/          # Major screens (LoginScreen, DashboardScreen, etc.)
+│   ├── navigations/      # React Navigation config
+│   ├── styles/           # Common styles and theming
+│   ├── utils/            # Utility functions, constants
+│   └── api/              # API calls if needed
+│
+└── package.json
+
 
 ## 1. Getting Started: Local Development Setup
 
@@ -118,7 +121,7 @@ These are the core philosophies that guide how we write code.
 
 ---
 
-## 3. Automation: Enforcing the Standards
+## 3. Enforcing the Standards
 
 We will use tools to automatically enforce style and find errors.
 
@@ -162,6 +165,136 @@ This section defines how we work together as a team.
     *   Address any feedback from your reviewer by pushing new commits to your branch.
     *   Once the PR is **approved**, merge it using the **"Squash and merge"** option.
     *   Delete the feature branch after a successful merge.
+5.  **Stylesheet Usage**
+
+•⁠  ⁠Always use StyleSheet.create()
+
+⁠ js
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+});
+ ⁠
+
+•⁠  ⁠Never use plain objects
+
+⁠ js
+const styles = {
+  container: {
+    flex: 1,
+  },
+};
+ ⁠
+
+### Inline Styles
+
+•⁠  ⁠Use inline styles only for dynamic values
+
+⁠ js
+<View style={[styles.box, { width: dynamicWidth }]} />
+ ⁠
+
+•⁠  ⁠Dont Use inline styles for static values
+
+⁠ js
+<View style={{ padding: 16, backgroundColor: '#fff' }} />
+ ⁠
+
+## JavaScript Best Practices
+
+### Arrow Functions
+
+•⁠  ⁠Use arrow functions for callbacks
+
+⁠ js
+const handlePress = () => {
+  console.log('Pressed');
+};
+ ⁠
+
+•⁠  ⁠Implicit return for simple functions
+
+⁠ js
+const getFullName = (first, last) => `${first} ${last}`;
+ ⁠
+
+### Array Methods
+
+•⁠  ⁠Use map, filter, reduce instead of loops
+
+⁠ js
+const userNames = users.map(user => user.name);
+const activeUsers = users.filter(user => user.isActive);
+ ⁠
+
+•⁠  ⁠Never use traditional for loops when array methods work
+
+⁠ js
+for (let i = 0; i < users.length; i++) {
+  names.push(users[i].name);
+}
+ ⁠
+
+## React Native Best Practices
+
+•⁠  ⁠Use FlatList for long lists
+
+⁠ js
+<FlatList
+  data={items}
+  renderItem={({ item }) => <ItemCard item={item} />}
+  keyExtractor={item => item.id}
+/>
+ ⁠
+
+•⁠  ⁠Dont use ScrollView with map for long lists
+
+⁠ js
+<ScrollView>
+  {items.map(item => <ItemCard key={item.id} item={item} />)}
+</ScrollView>
+ ⁠
+
+### Platform-Specific Code
+
+•⁠  ⁠Use Platform module for platform-specific code
+
+⁠ js
+import { Platform } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    paddingTop: Platform.OS === 'ios' ? 20 : 0,
+  },
+});
+ ⁠
+
+•⁠  ⁠Use ⁠ Platform.select ⁠ for multiple values
+
+⁠ js
+const padding = Platform.select({
+  ios: 20,
+  android: 10,
+  default: 0,
+});
+ ⁠
+
+## Git Commit Standards
+
+•⁠  ⁠Write clear, descriptive commit messages
+•⁠  ⁠Start with a verb: ⁠ Add ⁠, ⁠ Fix ⁠, ⁠ Update ⁠, ⁠ Remove ⁠, ⁠ Refactor ⁠
+
+Examples:
+
+⁠ Add user authentication flow ⁠
+
+⁠ Fix navigation bug on Android ⁠
+
+⁠ Update profile screen UI ⁠
+
+⁠ Remove deprecated API calls ⁠
 
 ### Commit Messages
 We will follow the **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** specification.
