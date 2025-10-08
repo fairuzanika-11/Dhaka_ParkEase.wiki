@@ -18,7 +18,6 @@ We will adopt a standard monorepo structure with a `client` and `server` directo
 
 
 /daka-parkease
-│
 ├── App.js                # Main app starter
 ├── index.js              # Entry point
 ├── .env                  # For environment variables
@@ -30,21 +29,6 @@ We will adopt a standard monorepo structure with a `client` and `server` directo
 │   ├── styles/           # Common styles and theming
 │   ├── utils/            # Utility functions, constants
 │   └── api/              # API calls if needed
-│
-└── package.json
-│
-├── App.js                # Main app starter
-├── index.js              # Entry point
-├── .env                  # For environment variables
-├── src/
-│   ├── assets/           # Images, fonts, icons
-│   ├── components/       # Reusable UI components (Button, Card, etc.)
-│   ├── screens/          # Major screens (LoginScreen, DashboardScreen, etc.)
-│   ├── navigations/      # React Navigation config
-│   ├── styles/           # Common styles and theming
-│   ├── utils/            # Utility functions, constants
-│   └── api/              # API calls if needed
-│
 └── package.json
 
 
