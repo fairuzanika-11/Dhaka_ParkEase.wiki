@@ -17,6 +17,8 @@ This document outlines the coding standards and best practices for the project. 
 We will adopt a standard monorepo structure with a `client` and `server` directory to keep the frontend and backend codebases separate but co-located.
 
 
+
+```bash
 /daka-parkease
 ├── App.js                # Main app starter
 ├── index.js              # Entry point
