@@ -10,72 +10,8 @@ This document outlines the coding standards and best practices for the project. 
 > *   **Don't Repeat Yourself (DRY):** Reuse code where possible. Create utility functions for common logic.
 > *   **Consistency:** Strive for consistency in naming, formatting, and architecture across the entire project.
 
----
 
-## Project Structure
-
-We will adopt a standard monorepo structure with a `client` and `server` directory to keep the frontend and backend codebases separate but co-located.
-
-
-
-```bash
-/daka-parkease
-├── App.js                # Main app starter
-├── index.js              # Entry point
-├── .env                  # For environment variables
-├── src/
-│   ├── assets/           # Images, fonts, icons
-│   ├── components/       # Reusable UI components (Button, Card, etc.)
-│   ├── screens/          # Major screens (LoginScreen, DashboardScreen, etc.)
-│   ├── navigations/      # React Navigation config
-│   ├── styles/           # Common styles and theming
-│   ├── utils/            # Utility functions, constants
-│   └── api/              # API calls if needed
-└── package.json
-
-
-## 1. Getting Started: Local Development Setup
-
-This guide provides step-by-step instructions for setting up the project on your local machine.
-
-### **Prerequisites**
-Before you begin, ensure you have the following software installed:
-*   **Node.js:** Version `16.x` or higher. ([Download here](https://nodejs.org/))
-*   **npm:** (Comes bundled with Node.js)
-*   **Git:** ([Download here](https://git-scm.com/))
-*   **MongoDB:** A local installation or a free cloud instance from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
-*   **VS Code:** (Recommended) with the `ESLint` and `Prettier` extensions installed.
-
-### **Installation & Setup**
-
-#### **Step 1: Clone the Repository**
-Open your terminal and clone the project from GitHub:
-```bash
-git clone <your-repository-url>
-cd daka-parkease```
-
-#### **Step 2: Backend Setup (`/server`)**
-1.  Navigate to the server directory: `cd server`
-2.  Install dependencies: `npm install`
-3.  Create the environment file `.env` in the `/server` directory. Use `.env.example` as a template and fill in your values.
-    ```env
-    MONGO_URI=your_mongodb_connection_string
-    JWT_SECRET=a_very_strong_and_secret_key
-    PORT=5000
-    ```
-4.  Start the backend server: `npm run dev`
-
-#### **Step 3: Frontend Setup (`/client`)**
-Open a **new terminal window**.
-1.  Navigate to the client directory: `cd client`
-2.  Install dependencies: `npm install`
-3.  Start the frontend development server: `npm start`
-
-Your setup is complete when the backend is running on port 5000 and the frontend is running on port 3000 in your browser.
-
----
-
-## 2. Universal Coding Principles
+## . Universal Coding Principles
 
 These are the core philosophies that guide how we write code.
 
