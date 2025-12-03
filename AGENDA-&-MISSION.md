@@ -1,17 +1,17 @@
-# 🌿 Project: Dhaka Park Ease
+# Project: Dhaka Park Ease
 
 > **"Reclaiming the city's lungs, one byte at a time."**
 
 ---
 
-## 👁️ Vision
+##  Vision
 **To transform Dhaka into a city where every citizen—regardless of age, gender, or ability—can effortlessly locate, access, and enjoy safe green spaces.**
 
 We envision a digital ecosystem that bridges the gap between the people of Dhaka and their public spaces, fostering a culture of community ownership, safety, and environmental stewardship through open technology.
 
 ---
 
-## 🚀 Mission
+##  Mission
 **Dhaka Park Ease** aims to build the most comprehensive, community-driven open-source platform for Dhaka’s public spaces. By leveraging open data, crowdsourcing, and civic technology, we strive to:
 
 1.  **Democratize Information:** Make critical information about park amenities, hours, and accessibility instantly available.
@@ -20,7 +20,7 @@ We envision a digital ecosystem that bridges the gap between the people of Dhaka
 
 ---
 
-## 🚩 The Problem
+##  The Problem
 Dhaka is one of the most densely populated cities in the world. While efforts are being made to restore parks, citizens face significant hurdles:
 
 *   **Invisibility:** Citizens often don't know about smaller neighborhood parks or the specific amenities they offer (e.g., *Is there a functioning toilet? Is there a walking track?*).
@@ -29,18 +29,18 @@ Dhaka is one of the most densely populated cities in the world. While efforts ar
 
 ---
 
-## 💡 The Solution: Dhaka Park Ease Platform
+##  The Solution: Dhaka Park Ease Platform
 We are building a Progressive Web App (PWA) and API that aggregates data on all public spaces in Dhaka.
 
 ### Key Features (The "Ease" Factor)
-*   **🔍 Smart Finder:** Filter parks not just by location, but by **"Mood"** (Jogging, Family Picnic, Quiet Reading) and **Amenities** (Prayer Space, Kids Zone, Clean Water).
-*   **🛡️ Pink Zone Ratings:** A crowdsourced safety rating specifically for women and children, indicating well-lit areas and peak family hours.
+*   ** Smart Finder:** Filter parks not just by location, but by **"Mood"** (Jogging, Family Picnic, Quiet Reading) and **Amenities** (Prayer Space, Kids Zone, Clean Water).
+*   ** Pink Zone Ratings:** A crowdsourced safety rating specifically for women and children, indicating well-lit areas and peak family hours.
 *   **♿ Access for All:** Detailed tagging for wheelchair ramps, paved paths, and elderly-friendly seating.
 *   **📢 Citizen Watch:** A simple "Snap & Report" feature to log broken benches or waste.
 
 ---
 
-## 📅 The Agenda (Roadmap)
+## The Agenda (Roadmap)
 
 ### Phase 1: Foundation & Data (Months 1-3)
 *   **Goal:** Map 100% of major and minor parks in North and South Dhaka.
@@ -65,7 +65,7 @@ We are building a Progressive Web App (PWA) and API that aggregates data on all 
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 | :--- | :--- |
@@ -77,13 +77,13 @@ We are building a Progressive Web App (PWA) and API that aggregates data on all 
 
 ---
 
-## 🤝 How to Contribute
+##  How to Contribute
 
 We need more than just code. We need **Urban Explorers**!
 
-1.  **💻 Developers:** Check the `Issues` tab for `good first issue` tags. We need help with the map UI and API endpoints.
-2.  **🎨 Designers:** Help us create an interface that is friendly for non-tech-savvy users.
-3.  **📸 Data Scouts:** Don't code? No problem. Go to your local park, take photos, and update the amenities list in our database.
+1.  ** Developers:** Check the `Issues` tab for `good first issue` tags. We need help with the map UI and API endpoints.
+2.  ** Designers:** Help us create an interface that is friendly for non-tech-savvy users.
+3.  ** Data Scouts:** Don't code? No problem. Go to your local park, take photos, and update the amenities list in our database.
 
 ### License
 This project is licensed under the **MIT License**.
